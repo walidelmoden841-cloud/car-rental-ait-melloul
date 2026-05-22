@@ -1,0 +1,30 @@
+{
+  "entities": {
+    "Booking": {
+      "title": "Booking",
+      "description": "A car rental booking.",
+      "type": "object",
+      "properties": {
+        "carId": { "type": "string" },
+        "carName": { "type": "string" },
+        "price": { "type": "number" },
+        "currency": { "type": "string" },
+        "name": { "type": "string" },
+        "phone": { "type": "string" },
+        "email": { "type": "string" },
+        "departure": { "type": "string" },
+        "returnDate": { "type": "string" },
+        "status": { "type": "string" },
+        "createdAt": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "bookings/{bookingId}": {
+      "schema": {
+        "$ref": "Booking"
+      },
+      "description": "User bookings"
+    }
+  }
+}

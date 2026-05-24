@@ -94,8 +94,8 @@ const LoadingScreen: React.FC<{ t: any }> = ({ t }) => {
         className="text-center mb-12 px-6"
       >
         <p className="text-zinc-500 text-[10px] sm:text-xs font-black uppercase tracking-[0.4em] mb-4">{t.hero.subtitleTop}</p>
-        <h1 className="text-4xl sm:text-6xl md:text-7xl font-black text-white italic tracking-tighter leading-none select-none">
-          Agder
+        <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-white italic tracking-tighter leading-none select-none">
+          Ait Melloul<span className="text-brand-accent">.</span><br/>Car
         </h1>
       </motion.div>
 
@@ -373,7 +373,7 @@ export default function App() {
                       });
                       
                       // Use location.href instead of window.open for better in-app browser support
-                      window.location.href = whatsappUrl;
+                      window.open(whatsappUrl, '_blank');
                       
                       setBookingSuccess(true); 
                       setTimeout(() => { 
@@ -475,23 +475,13 @@ export default function App() {
 
       {/* Navbar */}
       <nav id="navbar" className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-3 px-4 lg:px-8 xl:px-12 ${
-        isHeaderScrolled ? 'bg-white/95 border-b border-zinc-200' : 'bg-transparent'
+        isHeaderScrolled ? 'bg-white/95 border-b border-zinc-200 backdrop-blur-md' : 'bg-transparent'
       }`}>
-        <div className="max-w-[100rem] mx-auto flex items-center justify-between h-14 lg:h-16 px-2 xl:px-6">
+        <div className="max-w-[100rem] mx-auto flex items-center justify-between h-16 lg:h-24 px-2 xl:px-6">
           
           {/* Logo - Far Right in RTL */}
-          <div className="flex items-center gap-2 lg:gap-3 order-1 cursor-pointer" onClick={() => { setCurrentView('home'); window.scrollTo(0,0); }}>
-            <div className="w-10 h-10 lg:w-12 lg:h-12 bg-brand-accent rounded-2xl flex items-center justify-center shadow-[0_0_25px_rgba(255,107,0,0.4)] border border-white/20 group transition-all hover:scale-110 active:scale-95">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
-                <circle cx="7" cy="17" r="2" />
-                <path d="M9 17h6" />
-                <circle cx="17" cy="17" r="2" />
-              </svg>
-            </div>
-            <h1 className="font-black text-xl lg:text-2xl leading-tight uppercase italic tracking-tighter text-brand-accent whitespace-nowrap">
-              Agder
-            </h1>
+          <div className={`flex items-center order-1 cursor-pointer px-3 lg:px-6 py-1 transition-all duration-300`} onClick={() => { setCurrentView('home'); window.scrollTo(0,0); }}>
+            <img src="https://i.ibb.co/dw810XkX/Chat-GPT-Image-24-mai-2026-14-29-34.png" alt="Ait Melloul Car Logo" className="w-24 lg:w-36 h-auto object-contain" />
           </div>
           
           {/* Desktop Navigation - Center */}
@@ -612,10 +602,7 @@ export default function App() {
           >
             <div className="flex items-center justify-between mb-12">
               <div className="flex items-center gap-2">
-                <div className="w-8 h-8 bg-brand-accent rounded-lg flex items-center justify-center">
-                  <CarFront size={18} className="text-white" />
-                </div>
-                <span className="font-black text-lg text-white italic">Agder</span>
+                <img src="https://i.ibb.co/dw810XkX/Chat-GPT-Image-24-mai-2026-14-29-34.png" alt="Logo" className="w-32 h-auto object-contain" />
               </div>
               <button 
                 onClick={() => setIsMenuOpen(false)}
@@ -1236,17 +1223,7 @@ export default function App() {
               {/* Column 1: Logo and About */}
               <div className="flex flex-col space-y-6">
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 bg-brand-accent rounded-[1rem] flex items-center justify-center border border-white/20">
-                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                        <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
-                        <circle cx="7" cy="17" r="2" />
-                        <path d="M9 17h6" />
-                        <circle cx="17" cy="17" r="2" />
-                      </svg>
-                  </div>
-                  <h2 className="text-3xl font-black italic uppercase tracking-tighter leading-none text-white">
-                    Agder
-                  </h2>
+                  <img src="https://i.ibb.co/dw810XkX/Chat-GPT-Image-24-mai-2026-14-29-34.png" alt="Logo" className="w-40 lg:w-48 h-auto object-contain" />
                 </div>
                 <p className="text-zinc-500 font-medium text-sm leading-relaxed max-w-sm">
                   {t.footer.about}
@@ -1338,7 +1315,7 @@ export default function App() {
           <div className="max-w-7xl mx-auto px-4 lg:px-12 border-t border-white/5 pt-8">
             <div className="flex flex-col md:flex-row justify-between items-center gap-4">
                 <p className="text-zinc-600 font-medium text-xs text-center md:text-left">
-                  &copy; {new Date().getFullYear()} Agder. All rights reserved.
+                  &copy; {new Date().getFullYear()} Ait Melloul Car. All rights reserved.
                 </p>
                 <div className="flex items-center gap-6">
                    <a 

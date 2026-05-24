@@ -297,25 +297,18 @@ export default function AdminDashboard({ onBack }: { onBack: () => void }) {
   };
 
   const deleteBooking = async (id: string) => {
-    // eslint-disable-next-line no-restricted-globals
-    if (confirm(t.deleteBooking)) {
-      try {
-        await deleteDoc(doc(db, 'bookings', id));
-      } catch(err) {
-        console.error(err);
-      }
+    try {
+      await deleteDoc(doc(db, 'bookings', id));
+    } catch(err) {
+      console.error(err);
     }
   };
 
   const deleteCar = async (id: string) => {
-    // eslint-disable-next-line no-restricted-globals
-    if (confirm(t.deleteCar)) {
-      try {
-        await setDoc(doc(db, 'cars', id), { isDeleted: true }, { merge: true });
-      } catch(err) {
-        console.error(err);
-        alert("Une erreur s'est produite lors de la suppression.");
-      }
+    try {
+      await setDoc(doc(db, 'cars', id), { isDeleted: true }, { merge: true });
+    } catch(err) {
+      console.error(err);
     }
   };
 
@@ -486,13 +479,13 @@ export default function AdminDashboard({ onBack }: { onBack: () => void }) {
       {/* Sidebar (Desktop) / Bottom Nav (Mobile) */}
       <div className="hidden md:flex flex-col w-64 lg:w-72 bg-zinc-950 border-r border-white/10 h-screen sticky top-0">
         <div className="p-8 border-b border-white/5">
-          <div className="flex items-center gap-3 cursor-pointer" onClick={onBack}>
-            <button className="w-10 h-10 bg-brand-accent rounded-[0.8rem] flex items-center justify-center text-white shadow-lg shadow-brand-accent/20">
+          <div className="flex flex-col gap-3 cursor-pointer" onClick={onBack}>
+            <button className="w-10 h-10 bg-brand-accent rounded-[0.8rem] flex items-center justify-center text-white shadow-lg shadow-brand-accent/20 flex-none self-start">
                <ArrowLeft size={18} />
             </button>
-            <div>
-              <h1 className="font-black text-xl leading-tight uppercase italic tracking-tighter text-white">Agder</h1>
-              <span className="text-[10px] uppercase font-bold text-zinc-500 tracking-[0.2em] italic">{t.logout}</span>
+            <div className="flex flex-col gap-1 items-start mt-2">
+              <img src="https://i.ibb.co/dw810XkX/Chat-GPT-Image-24-mai-2026-14-29-34.png" alt="Logo" className="w-32 h-auto object-contain" />
+              <span className="text-[10px] uppercase font-bold text-zinc-500 tracking-[0.2em] italic ml-1 mt-1">{t.logout}</span>
             </div>
           </div>
         </div>

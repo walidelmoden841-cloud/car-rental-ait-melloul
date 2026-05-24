@@ -192,7 +192,7 @@ export const TRANSLATIONS: Record<string, TranslationSet> = {
       },
     },
     services: {
-      title: "معايير Agder",
+      title: "معايير Ait Melloul Car",
       airport: {
         title: "توصيل مجاني للمطار",
         desc: "نقوم بتوصيل سيارتك مباشرة إلى مطار أكادير المسيرة دون أي تكلفة إضافية.",
@@ -272,7 +272,7 @@ export const TRANSLATIONS: Record<string, TranslationSet> = {
     },
     footer: {
       about:
-        "Agder هي الوجهة الأولى لتأجير السيارات الفاخرة والاقتصادية في أكادير. نحن نلتزم بالجودة والموثوقية.",
+        "Ait Melloul Car هي الوجهة الأولى لتأجير السيارات الفاخرة والاقتصادية في أكادير. نحن نلتزم بالجودة والموثوقية.",
       links: [
         {
           title: "روابط سريعة",
@@ -290,7 +290,7 @@ export const TRANSLATIONS: Record<string, TranslationSet> = {
           ],
         },
       ],
-      copyright: "© 2026 Agder. جميع الحقوق محفوظة.",
+      copyright: "© 2026 Ait Melloul Car. جميع الحقوق محفوظة.",
     },
   },
   en: {
@@ -377,7 +377,7 @@ export const TRANSLATIONS: Record<string, TranslationSet> = {
       },
     },
     services: {
-      title: "THE Agder STANDARD",
+      title: "THE Ait Melloul Car STANDARD",
       airport: {
         title: "Free Airport Delivery",
         desc: "We deliver your car directly to Agadir Al Massira Airport at no extra cost.",
@@ -460,7 +460,7 @@ export const TRANSLATIONS: Record<string, TranslationSet> = {
     },
     footer: {
       about:
-        "Agder is the premier destination for luxury and economy car rentals in Agadir. We are committed to quality and reliability.",
+        "Ait Melloul Car is the premier destination for luxury and economy car rentals in Agadir. We are committed to quality and reliability.",
       links: [
         {
           title: "Quick Links",
@@ -478,7 +478,7 @@ export const TRANSLATIONS: Record<string, TranslationSet> = {
           ],
         },
       ],
-      copyright: "© 2026 Agder. All rights reserved.",
+      copyright: "© 2026 Ait Melloul Car. All rights reserved.",
     },
   },
   fr: {
@@ -565,7 +565,7 @@ export const TRANSLATIONS: Record<string, TranslationSet> = {
       },
     },
     services: {
-      title: "LE STANDARD Agder",
+      title: "LE STANDARD Ait Melloul Car",
       airport: {
         title: "Livraison Aéroport Gratuite",
         desc: "Nous livrons votre voiture directement à l'aéroport d'Agadir Al Massira sans frais.",
@@ -648,7 +648,7 @@ export const TRANSLATIONS: Record<string, TranslationSet> = {
     },
     footer: {
       about:
-        "Agder est la destination de choix pour la location de voitures de luxe et économiques à Agadir. Nous nous engageons sur la qualité et la fiabilité.",
+        "Ait Melloul Car est la destination de choix pour la location de voitures de luxe et économiques à Agadir. Nous nous engageons sur la qualité et la fiabilité.",
       links: [
         {
           title: "Liens Rapides",
@@ -666,7 +666,7 @@ export const TRANSLATIONS: Record<string, TranslationSet> = {
           ],
         },
       ],
-      copyright: "© 2026 Agder. Tous droits réservés.",
+      copyright: "© 2026 Ait Melloul Car. Tous droits réservés.",
     },
   },
 };

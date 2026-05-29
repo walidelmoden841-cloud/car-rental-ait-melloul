@@ -39,7 +39,7 @@ import { CARS, VALUE_PROPS, TRANSLATIONS } from './constants';
 import { Language, Currency, Car } from './types';
 import AdminDashboard from './components/AdminDashboard';
 
-const WHATSAPP_LINK = "https://wa.me/212661432164";
+const WHATSAPP_LINK = "https://wa.me/212666440268";
 
 const EXCHANGE_RATES = {
   DH: 1,
@@ -353,7 +353,7 @@ export default function App() {
                       const message = `*طلب حجز سيارة / Car Booking Request* 🚗\n\n*السيارة (Car)*: ${selectedCar?.name}\n*السعر (Price)*: ${selectedCar ? convertPrice(selectedCar.price) : ''} ${currency}/DAY\n\n*الاسم (Name)*: ${name}\n*الهاتف (Phone)*: ${phone}\n*الإيميل (Email)*: ${email || 'N/A'}\n*تاريخ الاستلام (Departure)*: ${departure}\n*تاريخ العودة (Return)*: ${returnDate}`;
                       
                       
-                      const whatsappUrl = `https://wa.me/212661432164?text=${encodeURIComponent(message)}`;
+                      const whatsappUrl = `https://wa.me/212666440268?text=${encodeURIComponent(message)}`;
                       
                       // Fire and forget Firebase write to not block the popup (critical for in-app browsers like FB)
                       addDoc(collection(db, 'bookings'), {
@@ -481,7 +481,7 @@ export default function App() {
           
           {/* Logo - Far Right in RTL */}
           <div className={`flex items-center order-1 cursor-pointer px-3 lg:px-6 py-1 transition-all duration-300`} onClick={() => { setCurrentView('home'); window.scrollTo(0,0); }}>
-            <img src="https://i.ibb.co/6cHJQhss/Chat-GPT-Image-27-mai-2026-22-19-38.png" alt="Ait Melloul Car Logo" className="w-24 lg:w-36 h-auto object-contain" />
+            <img src="https://i.postimg.cc/KYxk54Zc/Chat-GPT-Image-27-mai-2026-22-19-38.png" alt="Ait Melloul Car Logo" className="w-24 lg:w-36 h-auto object-contain" />
           </div>
           
           {/* Desktop Navigation - Center */}
@@ -602,7 +602,7 @@ export default function App() {
           >
             <div className="flex items-center justify-between mb-12">
               <div className="flex items-center gap-2">
-                <img src="https://i.ibb.co/6cHJQhss/Chat-GPT-Image-27-mai-2026-22-19-38.png" alt="Logo" className="w-32 h-auto object-contain" />
+                <img src="https://i.postimg.cc/KYxk54Zc/Chat-GPT-Image-27-mai-2026-22-19-38.png" alt="Logo" className="w-32 h-auto object-contain" />
               </div>
               <button 
                 onClick={() => setIsMenuOpen(false)}
@@ -1223,7 +1223,7 @@ export default function App() {
               {/* Column 1: Logo and About */}
               <div className="flex flex-col space-y-6">
                 <div className="flex items-center gap-3">
-                  <img src="https://i.ibb.co/6cHJQhss/Chat-GPT-Image-27-mai-2026-22-19-38.png" alt="Logo" className="w-40 lg:w-48 h-auto object-contain" />
+                  <img src="https://i.postimg.cc/KYxk54Zc/Chat-GPT-Image-27-mai-2026-22-19-38.png" alt="Logo" className="w-40 lg:w-48 h-auto object-contain" />
                 </div>
                 <p className="text-zinc-500 font-medium text-sm leading-relaxed max-w-sm">
                   {t.footer.about}
@@ -1277,13 +1277,13 @@ export default function App() {
                     {t.contact.title}
                   </h3>
                   
-                  <a href="tel:+212661432164" className="flex gap-4 group cursor-pointer w-fit">
+                  <a href="tel:+212666440268" className="flex gap-4 group cursor-pointer w-fit">
                     <div className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-brand-accent shrink-0 group-hover:bg-brand-accent group-hover:text-white transition-all">
                       <Phone size={18} />
                     </div>
                     <div>
                       <p className="text-zinc-600 text-[10px] font-bold uppercase mb-0.5">{t.contact.phone.title}</p>
-                      <p className="text-white text-sm font-semibold hover:text-brand-accent transition-colors rtl:text-right ltr:text-left"><span dir="ltr">+212 661-432164</span></p>
+                      <p className="text-white text-sm font-semibold hover:text-brand-accent transition-colors rtl:text-right ltr:text-left"><span dir="ltr">0666-440268</span></p>
                     </div>
                   </a>
 

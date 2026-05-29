@@ -484,7 +484,7 @@ export default function AdminDashboard({ onBack }: { onBack: () => void }) {
                <ArrowLeft size={18} />
             </button>
             <div className="flex flex-col gap-1 items-start mt-2">
-              <img src="https://i.ibb.co/6cHJQhss/Chat-GPT-Image-27-mai-2026-22-19-38.png" alt="Logo" className="w-32 h-auto object-contain" />
+              <img src="https://i.postimg.cc/KYxk54Zc/Chat-GPT-Image-27-mai-2026-22-19-38.png" alt="Logo" className="w-32 h-auto object-contain" />
               <span className="text-[10px] uppercase font-bold text-zinc-500 tracking-[0.2em] italic ml-1 mt-1">{t.logout}</span>
             </div>
           </div>

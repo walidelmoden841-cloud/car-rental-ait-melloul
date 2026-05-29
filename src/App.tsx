@@ -474,22 +474,22 @@ export default function App() {
       </div>
 
       {/* Navbar */}
-      <nav id="navbar" className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-3 px-4 lg:px-8 xl:px-12 ${
+      <nav id="navbar" className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-2 lg:py-3 px-2 lg:px-4 xl:px-8 ${
         isHeaderScrolled ? 'bg-white/95 border-b border-zinc-200 backdrop-blur-md' : 'bg-transparent'
       }`}>
-        <div className="max-w-[100rem] mx-auto flex items-center justify-between h-16 lg:h-24 px-2 xl:px-6">
+        <div className="max-w-[100rem] mx-auto flex items-center justify-between h-16 lg:h-20 px-1 xl:px-4">
           
           {/* Logo - Far Right in RTL */}
-          <div className={`flex items-center order-1 cursor-pointer px-3 lg:px-6 py-1 transition-all duration-300`} onClick={() => { setCurrentView('home'); window.scrollTo(0,0); }}>
-            <img src="https://i.postimg.cc/KYxk54Zc/Chat-GPT-Image-27-mai-2026-22-19-38.png" alt="Ait Melloul Car Logo" className="w-24 lg:w-36 h-auto object-contain" />
+          <div className={`flex items-center order-1 cursor-pointer px-2 lg:px-4 py-1 transition-all duration-300`} onClick={() => { setCurrentView('home'); window.scrollTo(0,0); }}>
+            <img src="https://i.postimg.cc/KYxk54Zc/Chat-GPT-Image-27-mai-2026-22-19-38.png" alt="Ait Melloul Car Logo" className="w-24 lg:w-32 h-auto object-contain" />
           </div>
           
           {/* Desktop Navigation - Center */}
-          <nav className="hidden xl:flex items-center gap-2 lg:gap-4 xl:gap-6 2xl:gap-8 order-2 flex-1 justify-center px-2">
-            <a href="#fleet" onClick={(e) => { e.preventDefault(); setCurrentView('cars'); window.scrollTo({top: 0, behavior: 'smooth'}); }} className={`text-[10px] xl:text-[11px] 2xl:text-xs font-bold hover:text-brand-accent transition-all duration-300 uppercase tracking-wider whitespace-nowrap ${isHeaderScrolled ? 'text-zinc-700' : 'text-white/90'}`}>{t.nav.fleet}</a>
-            <a href="#services" onClick={(e) => { if(currentView === 'cars') { e.preventDefault(); setCurrentView('home'); setTimeout(() => document.getElementById('services')?.scrollIntoView({behavior: 'smooth'}), 100); } }} className={`text-[10px] xl:text-[11px] 2xl:text-xs font-bold hover:text-brand-accent transition-all duration-300 uppercase tracking-wider whitespace-nowrap ${isHeaderScrolled ? 'text-zinc-700' : 'text-white/90'}`}>{t.nav.features}</a>
-            <a href="#faq" onClick={(e) => { if(currentView === 'cars') { e.preventDefault(); setCurrentView('home'); setTimeout(() => document.getElementById('faq')?.scrollIntoView({behavior: 'smooth'}), 100); } }} className={`text-[10px] xl:text-[11px] 2xl:text-xs font-bold hover:text-brand-accent transition-all duration-300 uppercase tracking-wider whitespace-nowrap ${isHeaderScrolled ? 'text-zinc-700' : 'text-white/90'}`}>{t.nav.faq}</a>
-            <a href="#footer" onClick={(e) => { if(currentView === 'cars') { e.preventDefault(); setCurrentView('home'); setTimeout(() => document.getElementById('footer')?.scrollIntoView({behavior: 'smooth'}), 100); } }} className={`text-[10px] xl:text-[11px] 2xl:text-xs font-bold hover:text-brand-accent transition-all duration-300 uppercase tracking-wider whitespace-nowrap ${isHeaderScrolled ? 'text-zinc-700' : 'text-white/90'}`}>{t.nav.contact}</a>
+          <nav className="hidden lg:flex items-center gap-2 lg:gap-3 xl:gap-5 2xl:gap-7 order-2 flex-1 justify-center px-1">
+            <a href="#fleet" onClick={(e) => { e.preventDefault(); setCurrentView('cars'); window.scrollTo({top: 0, behavior: 'smooth'}); }} className={`text-[10px] lg:text-[11px] xl:text-xs font-bold hover:text-brand-accent transition-all duration-300 uppercase tracking-wider whitespace-nowrap ${isHeaderScrolled ? 'text-zinc-700' : 'text-white/90'}`}>{t.nav.fleet}</a>
+            <a href="#services" onClick={(e) => { if(currentView === 'cars') { e.preventDefault(); setCurrentView('home'); setTimeout(() => document.getElementById('services')?.scrollIntoView({behavior: 'smooth'}), 100); } }} className={`text-[10px] lg:text-[11px] xl:text-xs font-bold hover:text-brand-accent transition-all duration-300 uppercase tracking-wider whitespace-nowrap ${isHeaderScrolled ? 'text-zinc-700' : 'text-white/90'}`}>{t.nav.features}</a>
+            <a href="#faq" onClick={(e) => { if(currentView === 'cars') { e.preventDefault(); setCurrentView('home'); setTimeout(() => document.getElementById('faq')?.scrollIntoView({behavior: 'smooth'}), 100); } }} className={`text-[10px] lg:text-[11px] xl:text-xs font-bold hover:text-brand-accent transition-all duration-300 uppercase tracking-wider whitespace-nowrap ${isHeaderScrolled ? 'text-zinc-700' : 'text-white/90'}`}>{t.nav.faq}</a>
+            <a href="#footer" onClick={(e) => { if(currentView === 'cars') { e.preventDefault(); setCurrentView('home'); setTimeout(() => document.getElementById('footer')?.scrollIntoView({behavior: 'smooth'}), 100); } }} className={`text-[10px] lg:text-[11px] xl:text-xs font-bold hover:text-brand-accent transition-all duration-300 uppercase tracking-wider whitespace-nowrap ${isHeaderScrolled ? 'text-zinc-700' : 'text-white/90'}`}>{t.nav.contact}</a>
           </nav>
           
           {/* UTILITY BUTTONS - Far Left in RTL */}
@@ -569,7 +569,7 @@ export default function App() {
             {/* Mobile Toggle */}
             <button 
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className={`xl:hidden p-2 transition-colors ${isHeaderScrolled ? 'text-zinc-900 hover:text-brand-accent' : 'text-white hover:text-brand-accent'}`}
+              className={`lg:hidden p-2 transition-colors ${isHeaderScrolled ? 'text-zinc-900 hover:text-brand-accent' : 'text-white hover:text-brand-accent'}`}
             >
               {isMenuOpen ? <X size={26} /> : <Menu size={26} />}
             </button>
